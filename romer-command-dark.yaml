@@ -1,0 +1,336 @@
+name: romer-command-dark
+label: Romer Command Dark
+description: A compact command-dashboard theme inspired by Romer's near-black operating layer, cool off-white type, indigo and cyan signals, amber warnings, thin borders, and restrained glass panels.
+palette:
+  background: "#070708"
+  midground: "#E5E2E3"
+  foreground:
+    hex: "#FFFFFF"
+    alpha: 0
+  warmGlow: "rgba(94, 107, 255, 0.18)"
+  noiseOpacity: 0.18
+typography:
+  fontSans: "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+  fontMono: "Inter, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace"
+  fontDisplay: "Manrope, Inter, ui-sans-serif, system-ui, sans-serif"
+  fontUrl: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;520;600;700&family=Inter:wght@400;500;600&display=swap"
+  baseSize: 14px
+  lineHeight: 1.5
+  letterSpacing: 0
+layout:
+  radius: 4px
+  density: compact
+layoutVariant: standard
+componentStyles:
+  page:
+    background: "#070708"
+    color: "#E5E2E3"
+  card:
+    background: "rgba(16, 17, 18, 0.86)"
+    border: "1px solid #232426"
+    borderRadius: 4px
+    boxShadow: "inset 0 1px 0 rgba(255, 255, 255, 0.08)"
+  header:
+    background: "rgba(7, 7, 8, 0.94)"
+    borderBottom: "1px solid #232426"
+    backdropFilter: "blur(18px)"
+  footer:
+    background: "#0D0E0F"
+    borderTop: "1px solid #232426"
+  sidebar:
+    background: "#0D0E0F"
+    borderColor: "#232426"
+  tab:
+    background: "transparent"
+    activeBackground: "#232426"
+    activeForeground: "#E5E2E3"
+    inactiveForeground: "#9A9DA3"
+  progress:
+    background: "#232426"
+    foreground: "#5E6BFF"
+  badge:
+    background: "#1B1C1E"
+    foreground: "#C6C5D8"
+    border: "1px solid #232426"
+  backdrop:
+    background: "rgba(7, 7, 8, 0.72)"
+    backdropFilter: "blur(20px)"
+colorOverrides:
+  card: "#101112"
+  cardForeground: "#E5E2E3"
+  popover: "#111214"
+  popoverForeground: "#E5E2E3"
+  primary: "#5E6BFF"
+  primaryForeground: "#FFFFFF"
+  secondary: "#50D8E9"
+  secondaryForeground: "#001F23"
+  muted: "#1B1C1E"
+  mutedForeground: "#9A9DA3"
+  accent: "#BEC2FF"
+  accentForeground: "#000469"
+  destructive: "#FFB4AB"
+  destructiveForeground: "#690005"
+  success: "#C4FF44"
+  warning: "#FFB689"
+  border: "#232426"
+  input: "#1B1C1E"
+  ring: "#5E6BFF"
+customCSS: |
+  :root {
+    color-scheme: dark;
+    --romer-bg: #070708;
+    --romer-surface: #101112;
+    --romer-surface-low: #0d0e0f;
+    --romer-surface-raised: #111214;
+    --romer-surface-muted: #1b1c1e;
+    --romer-border: #232426;
+    --romer-border-strong: #454655;
+    --romer-text: #e5e2e3;
+    --romer-text-soft: #c6c5d8;
+    --romer-text-muted: #9a9da3;
+    --romer-primary: #5e6bff;
+    --romer-primary-soft: #bec2ff;
+    --romer-secondary: #50d8e9;
+    --romer-warning: #ffb689;
+    --romer-success: #c4ff44;
+    --romer-radius: 4px;
+    --romer-radius-lg: 8px;
+    --romer-shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    --romer-shadow-float: 0 18px 48px rgba(0, 0, 0, 0.42);
+  }
+
+  html,
+  body {
+    background: var(--romer-bg);
+    color: var(--romer-text);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+
+  body {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.01) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  ::selection {
+    background: var(--romer-primary);
+    color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  [data-title],
+  .title {
+    color: var(--romer-text);
+    font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif;
+    font-weight: 520;
+    letter-spacing: 0;
+  }
+
+  p,
+  small,
+  [data-muted],
+  .muted,
+  .description {
+    color: var(--romer-text-muted);
+  }
+
+  a {
+    color: var(--romer-primary-soft);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  a:hover {
+    color: var(--romer-secondary);
+  }
+
+  main,
+  [role="main"],
+  [data-dashboard],
+  .dashboard {
+    background: var(--romer-bg);
+    color: var(--romer-text);
+  }
+
+  header,
+  [role="banner"],
+  nav,
+  aside,
+  [role="navigation"] {
+    background-color: rgba(13, 14, 15, 0.94);
+    border-color: var(--romer-border);
+  }
+
+  header,
+  [role="banner"] {
+    backdrop-filter: blur(18px);
+    box-shadow: 0 1px 0 var(--romer-border);
+  }
+
+  aside,
+  [role="navigation"] {
+    box-shadow: inset -1px 0 0 var(--romer-border);
+  }
+
+  section {
+    border-color: var(--romer-border);
+  }
+
+  article,
+  .card,
+  .panel,
+  [data-card],
+  [data-panel],
+  [role="region"],
+  [role="group"] {
+    background: rgba(16, 17, 18, 0.86);
+    border: 1px solid var(--romer-border);
+    border-radius: var(--romer-radius);
+    box-shadow: var(--romer-shadow-inset);
+  }
+
+  .glass,
+  .popover,
+  [role="dialog"],
+  [role="menu"],
+  [data-popover] {
+    background: rgba(17, 18, 20, 0.82);
+    border: 1px solid var(--romer-border);
+    border-radius: var(--romer-radius-lg);
+    backdrop-filter: blur(20px);
+    box-shadow: var(--romer-shadow-inset), var(--romer-shadow-float);
+  }
+
+  button,
+  input,
+  select,
+  textarea,
+  [role="button"] {
+    border-radius: var(--romer-radius);
+    font: inherit;
+  }
+
+  button,
+  [role="button"] {
+    border: 1px solid var(--romer-border);
+    background: var(--romer-surface-muted);
+    color: var(--romer-text);
+    box-shadow: var(--romer-shadow-inset);
+  }
+
+  button:hover,
+  [role="button"]:hover {
+    border-color: var(--romer-border-strong);
+    background: #232426;
+  }
+
+  button[data-primary],
+  .primary,
+  [aria-current="page"] {
+    background: var(--romer-primary);
+    border-color: var(--romer-primary);
+    color: #ffffff;
+  }
+
+  input,
+  select,
+  textarea {
+    background: var(--romer-surface-muted);
+    border: 1px solid var(--romer-border);
+    color: var(--romer-text);
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus,
+  button:focus-visible,
+  [role="button"]:focus-visible,
+  a:focus-visible {
+    outline: 1px solid var(--romer-primary);
+    outline-offset: 2px;
+  }
+
+  table {
+    border-color: var(--romer-border);
+    border-collapse: collapse;
+  }
+
+  th,
+  td {
+    border-color: var(--romer-border);
+  }
+
+  th {
+    color: var(--romer-text-muted);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+
+  code,
+  kbd,
+  pre,
+  .mono,
+  [data-mono] {
+    color: var(--romer-text-soft);
+    font-family: Inter, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    letter-spacing: 0;
+  }
+
+  hr,
+  [role="separator"] {
+    border-color: var(--romer-border);
+  }
+
+  .badge,
+  [data-badge],
+  [role="status"] {
+    background: var(--romer-surface-muted);
+    border: 1px solid var(--romer-border);
+    border-radius: var(--romer-radius);
+    color: var(--romer-text-soft);
+  }
+
+  .success,
+  [data-state="success"] {
+    color: var(--romer-success);
+  }
+
+  .warning,
+  [data-state="warning"] {
+    color: var(--romer-warning);
+  }
+
+  .secondary,
+  [data-accent="secondary"] {
+    color: var(--romer-secondary);
+  }
+
+  progress,
+  [role="progressbar"] {
+    accent-color: var(--romer-primary);
+  }
+
+  * {
+    scrollbar-color: #353436 var(--romer-bg);
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--romer-bg);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #353436;
+    border: 2px solid var(--romer-bg);
+    border-radius: 999px;
+  }
